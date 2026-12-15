@@ -47,3 +47,6 @@ instance/
 .DS_Store
 Thumbs.db
 
+
+# Testing
+.pytest_cache/
