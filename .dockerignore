@@ -1,0 +1,34 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local databases
+instance/
+*.db
+*.sqlite*
+
+# Git metadata
+.git/
+.gitignore
+
+# IDE settings
+.idea/
+.vscode/
+
+# Tests
+tests/
+
+# Local environment variables
+.env
+.env.*
+
+# Documentation and macOS files
+README.md
+.DS_Store
